@@ -93,4 +93,52 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/not-loading/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/troubleshooting/"/>
   </url>
+  <url><loc>https://playazerothsurvivors.com/de/online-spielen/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playazerothsurvivors.com/how-to-play/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://playazerothsurvivors.com/de/online-spielen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/jugar-online/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/how-to-play/"/>
+  </url>
+  <url><loc>https://playazerothsurvivors.com/de/hexenmeister/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playazerothsurvivors.com/builds/warlock/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://playazerothsurvivors.com/de/hexenmeister/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/builds/warlock/"/>
+  </url>
+  <url><loc>https://playazerothsurvivors.com/de/krieger/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playazerothsurvivors.com/builds/warrior/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://playazerothsurvivors.com/de/krieger/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/builds/warrior/"/>
+  </url>
+  <url><loc>https://playazerothsurvivors.com/de/wo-spielen/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playazerothsurvivors.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://playazerothsurvivors.com/de/wo-spielen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/"/>
+  </url>
+  <url><loc>https://playazerothsurvivors.com/de/download/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playazerothsurvivors.com/download/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://playazerothsurvivors.com/de/download/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/download/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/download/"/>
+  </url>
+  <url><loc>https://playazerothsurvivors.com/es/jugar-online/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playazerothsurvivors.com/how-to-play/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://playazerothsurvivors.com/de/online-spielen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/jugar-online/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/how-to-play/"/>
+  </url>
+  <url><loc>https://playazerothsurvivors.com/es/guia-principiantes/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playazerothsurvivors.com/how-to-play/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://playazerothsurvivors.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/guia-principiantes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/how-to-play/"/>
+  </url>
+  <url><loc>https://playazerothsurvivors.com/es/tier-list/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://playazerothsurvivors.com/tier-list/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://playazerothsurvivors.com/de/tier-list/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://playazerothsurvivors.com/es/tier-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://playazerothsurvivors.com/tier-list/"/>
+  </url>
 </urlset>
