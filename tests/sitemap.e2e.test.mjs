@@ -1,5 +1,5 @@
 // e2e spec 2：sitemap 一致性（Q322-D3）
-// 30 条（27 既有 + Q284 追加 3 页），每条 loc 映射磁盘存在，本批 lastmod 更新锚定。
+// 38 条（27 既有 + Q284 追加 3 页 + TODO-1475 德西 8 页），每条 loc 映射磁盘存在，本批 lastmod 更新锚定。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
@@ -11,8 +11,8 @@ const xml = readFileSync(join(root, 'sitemap.xml'), 'utf8');
 
 export const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 
-test('sitemap: 总条数 = 30（27 既有 + Q284 三新页，零回归）', () => {
-  assert.equal(locs.length, 30, `实际 ${locs.length} 条`);
+test('sitemap: 总条数 = 38（27 既有 + Q284 三新页 + TODO-1475 德西八页）', () => {
+  assert.equal(locs.length, 38, `实际 ${locs.length} 条`);
 });
 
 test('sitemap: 两新页在图', () => {
