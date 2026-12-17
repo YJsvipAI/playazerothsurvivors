@@ -202,6 +202,9 @@ footer.site a:hover{color:var(--accent)}
 /* 1111 德西批：页脚 Language 行（全站统一） */
 .langline{max-width:1080px;margin:0 auto;padding:1rem 1.1rem .2rem;color:var(--muted);font-size:.88rem}
 .langline b{color:#c3c9d2;margin-right:.35rem}
+.fazier-badge{max-width:1080px;margin:0 auto;padding:0 1.1rem 1.2rem}
+.fazier-badge a{display:inline-block}
+.fazier-badge img{display:block;width:120px;height:40px}
 .langline a{color:var(--text);text-decoration:none}
 .langline a:hover{color:var(--accent);text-decoration:underline}
 .langline [aria-hidden]{margin:0 .15rem}
